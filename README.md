@@ -1,6 +1,6 @@
 # SkyRL prebuilt CUDA extension wheels — torch 2.13 / CUDA 13.0
 
-Stopgap wheels so [SkyRL](https://github.com/NovaSky-AI/SkyRL) can move to **torch 2.13**.
+Stopgap wheels so [SkyRL](https://github.com/skyrl-project/SkyRL) can move to **torch 2.13**.
 
 ## Why
 
